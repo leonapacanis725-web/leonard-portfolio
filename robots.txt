@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leonapacanis725-web.github.io/leonard-portfolio/sitemap.xml
