@@ -216,3 +216,28 @@ a:focus-visible {
     outline-offset: 4px;
     border-radius: 3px;
 }
+
+
+/* Lightweight contact form and illustrative review sample */
+.contact-form, .review-sample {
+    margin-top: 28px;
+    padding: 24px;
+    background: #0f1e30;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+}
+.contact-form { display: grid; gap: 10px; max-width: 680px; }
+.contact-form h3 { color: #38bdf8; margin-bottom: 8px; }
+.contact-form label { color: #e2e8f0; font-weight: 600; }
+.contact-form input:not([type="hidden"]), .contact-form textarea {
+    width: 100%; padding: 12px; border: 1px solid #334155; border-radius: 5px;
+    background: #07111f; color: #e2e8f0; font: inherit;
+}
+.contact-form button { border: 0; cursor: pointer; margin-top: 8px; }
+.form-note, .sample-label { color: #94a3b8; font-size: 13px; }
+.form-honeypot { position: absolute; left: -10000px; width: 1px; height: 1px; }
+.review-sample summary { color: #38bdf8; cursor: pointer; font-weight: 700; }
+.sample-columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 16px 0; }
+.sample-columns h4 { color: #e2e8f0; margin-bottom: 8px; }
+.sample-columns pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: 14px; border-radius: 6px; background: #07111f; color: #cbd5e1; font-size: 12px; }
+.review-sample > p:last-child { color: #94a3b8; margin-top: 12px; }
