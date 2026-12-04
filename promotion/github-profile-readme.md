@@ -8,7 +8,7 @@ I build practical cybersecurity experience through hands-on defensive investigat
 
 ## Featured Investigations
 
-- **[Windows Security Event Investigation](https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/windows-security-event-investigation.html)** — Correlated Windows Event IDs 4624, 4625, 4672, 4720, and 1102 to examine failed and successful logins, privileged activity, account creation, and Security log clearing in a simulated dataset.
+- **[Windows Security Event Investigation](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/windows-security-event-investigation.html)** — Correlated Windows Event IDs 4624, 4625, 4672, 4720, and 1102 to examine failed and successful logins, privileged activity, account creation, and Security log clearing in a simulated dataset.
 - **[Phishing Email Investigation](https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/phishing-email-analysis.html)** — Assessed sender-domain deception, urgency tactics, a misleading link hostname, and an unexpected ZIP attachment in a simulated email.
 - **[Network Traffic Analysis](https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/network-traffic-analysis.html)** — Used packet capture and Wireshark filtering to inspect ICMP Echo Requests and Replies.
 - **[Web Security Analysis](https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/web-security-analysis.html)** — Reviewed HTTP responses, security headers, HTTPS behavior, and TLS certificate validation.
