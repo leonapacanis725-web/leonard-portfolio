@@ -194,3 +194,25 @@ footer {
     color: #7dd3fc;
     text-decoration: underline;
 }
+
+
+/* Recruiter-facing skills matrix */
+.skills-matrix {
+    margin-top: 32px;
+    padding: 24px;
+    background: #0f1e30;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+}
+
+.skills-matrix h3 { color: #38bdf8; margin-bottom: 18px; }
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 18px; }
+.skill-group h4 { color: #e2e8f0; margin-bottom: 6px; font-size: 15px; }
+.skill-group p, .project-note { color: #94a3b8; font-size: 14px; }
+
+/* Visible keyboard focus for navigation and interactive links */
+a:focus-visible {
+    outline: 3px solid #7dd3fc;
+    outline-offset: 4px;
+    border-radius: 3px;
+}
