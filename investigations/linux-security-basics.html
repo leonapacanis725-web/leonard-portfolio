@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Review file permissions, account privileges, running processes, and listening network sockets in a personal Linux learning environment.">
+<link rel="canonical" href="https://leonapacanis725-web.github.io/leonard-portfolio/investigations/linux-security-basics.html">
+<meta property="og:title" content="Linux Security Basics | Leonard Apacanis">
+<meta property="og:type" content="article">
+<title>Linux Security Basics | Leonard Apacanis</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="navbar"><a href="../" class="logo"><img src="../assets/la-emblem.svg" alt="" width="36" height="36"> LEONARD APACANIS</a><nav><a href="../#about">About</a><a href="../#cybersecurity">Cybersecurity</a><a href="../#projects">Projects</a><a href="../#contact">Contact</a></nav></header>
+<main class="section investigation-page"><p class="eyebrow">CYBERSECURITY INVESTIGATION / PORTFOLIO WRITE-UP</p><h1>Linux Security Basics</h1><p class="investigation-intro">Review file permissions, account privileges, running processes, and listening network sockets in a personal Linux learning environment.</p>
+<section><h2>Environment &amp; Tools</h2><p>Linux terminal / Bash; stat, chmod, id, groups, ps, ss, grep, sudo.</p></section>
+<section><h2>Methodology</h2><ol><li>Inspect a test file with stat, change its mode from 0644 to 0600 with chmod, then restore 0644.</li>
+<li>Review UID, GID, and group membership with id and groups.</li>
+<li>Inspect processes with ps and validate ownership using owner-specific filters.</li>
+<li>Review listening sockets with ss -tuln and correlate process details with sudo ss -tulpn.</li></ol></section>
+<section><h2>Evidence &amp; Findings</h2><ul><li>The test file began at 0644, was changed to 0600, and was restored to 0644.</li>
+<li>The inspected account used UID 1000 and GID 1000 and belonged to the sudo group.</li>
+<li>A broad search for root also matched unrelated text such as rootless; filtering by process owner produced a more accurate result.</li>
+<li>UDP port 68 was listening on 0.0.0.0 and was associated with dhclient (PID 110), consistent with DHCP client activity in the observed environment.</li></ul></section>
+<section><h2>Defensive Takeaway</h2><p>Use restrictive permissions for sensitive files, review privileged group membership, and correlate listening ports with their owning processes.</p></section>
+<section><h2>Scope &amp; Limitations</h2><p>Educational review of a personal Linux learning environment, not a production-system security assessment.</p><p><a href="https://github.com/leonapacanis725-web/linux-security-basics" target="_blank" rel="noopener noreferrer">View source project and supporting evidence →</a></p></section>
+<section class="project-card"><h2>Want feedback on your cybersecurity README?</h2><p>The $19 Beginner Cybersecurity Portfolio &amp; README Review provides written recommendations on clarity, evidence, and organization for one beginner GitHub repository. It is a documentation review—not penetration testing, live scanning, or certification.</p><p><a class="primary-button" href="https://buy.stripe.com/3cI5kC2VFf6Hbrm7sU4Vy00">Request the $19 Review →</a></p></section><p><a href="../#cybersecurity">← Back to cybersecurity portfolio</a></p></main>
+<footer><p>© 2026 Leonard Apacanis. Built with curiosity and code.</p></footer>
+</body>
+</html>

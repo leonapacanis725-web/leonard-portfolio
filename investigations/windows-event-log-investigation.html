@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Analyze simulated Windows Security Event records to correlate authentication failures, successful access, privileged activity, account creation, and audit-log changes.">
+<link rel="canonical" href="https://leonapacanis725-web.github.io/leonard-portfolio/investigations/windows-event-log-investigation.html">
+<meta property="og:title" content="Windows Event Log Investigation | Leonard Apacanis">
+<meta property="og:type" content="article">
+<title>Windows Event Log Investigation | Leonard Apacanis</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="navbar"><a href="../" class="logo"><img src="../assets/la-emblem.svg" alt="" width="36" height="36"> LEONARD APACANIS</a><nav><a href="../#about">About</a><a href="../#cybersecurity">Cybersecurity</a><a href="../#projects">Projects</a><a href="../#contact">Contact</a></nav></header>
+<main class="section investigation-page"><p class="eyebrow">CYBERSECURITY INVESTIGATION / PORTFOLIO WRITE-UP</p><h1>Windows Event Log Investigation</h1><p class="investigation-intro">Analyze simulated Windows Security Event records to correlate authentication failures, successful access, privileged activity, account creation, and audit-log changes.</p>
+<section><h2>Environment &amp; Tools</h2><p>Simulated Windows Security log export reviewed from a Linux terminal; cat, grep, sort, uniq; windows-events.log.</p></section>
+<section><h2>Methodology</h2><ol><li>Review timestamps, Event IDs, account names, source IPs, and logon details.</li>
+<li>Extract and count Event IDs with grep, sort, and uniq.</li>
+<li>Correlate failed and successful logons by account, source IP, and time.</li>
+<li>Build a timeline and distinguish observed records from possible explanations.</li></ol></section>
+<section><h2>Evidence &amp; Findings</h2><ul><li>Four failed administrator logons (4625) came from 192.168.1.77 between 08:32:10 and 08:32:22 on 2026-10-03.</li>
+<li>An administrator logon succeeded from the same source at 08:32:30 (4624), followed by special privileges (4672).</li>
+<li>The administrator created backup_admin (4720), which later logged in from the same source.</li>
+<li>The Security audit log was cleared (1102). The sequence is suspicious and consistent with possible account compromise, but the log alone does not establish who controlled the source IP or prove cause.</li></ul></section>
+<section><h2>Defensive Takeaway</h2><p>Preserve logs, validate the source host and account owner, investigate unexpected accounts and privileged access, and correlate with endpoint and network telemetry before concluding compromise.</p></section>
+<section><h2>Scope &amp; Limitations</h2><p>Simulated logs in a controlled learning exercise. No live Windows host was accessed.</p><p><a href="https://github.com/leonapacanis725-web/windows-security-investigation" target="_blank" rel="noopener noreferrer">View source project and supporting evidence →</a></p></section>
+<section class="project-card"><h2>Want feedback on your cybersecurity README?</h2><p>The $19 Beginner Cybersecurity Portfolio &amp; README Review provides written recommendations on clarity, evidence, and organization for one beginner GitHub repository. It is a documentation review—not penetration testing, live scanning, or certification.</p><p><a class="primary-button" href="https://buy.stripe.com/3cI5kC2VFf6Hbrm7sU4Vy00">Request the $19 Review →</a></p></section><p><a href="../#cybersecurity">← Back to cybersecurity portfolio</a></p></main>
+<footer><p>© 2026 Leonard Apacanis. Built with curiosity and code.</p></footer>
+</body>
+</html>

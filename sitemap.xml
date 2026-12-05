@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://leonapacanis725-web.github.io/leonard-portfolio/</loc>
-  </url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/linux-security-basics.html</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/windows-event-log-investigation.html</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/network-traffic-analysis.html</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/web-security-analysis.html</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/linux-log-hunting.html</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/phishing-email-investigation.html</loc></url>
+<url><loc>https://leonapacanis725-web.github.io/leonard-portfolio/investigations/log4shell-vulnerability-triage.html</loc></url>
 </urlset>
