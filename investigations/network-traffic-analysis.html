@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Inspect network configuration, routing, socket activity, DNS resolution, and packet-level evidence in a Linux environment.">
+<link rel="canonical" href="https://leonapacanis725-web.github.io/leonard-portfolio/investigations/network-traffic-analysis.html">
+<meta property="og:title" content="Network Traffic Analysis | Leonard Apacanis">
+<meta property="og:type" content="article">
+<title>Network Traffic Analysis | Leonard Apacanis</title>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="navbar"><a href="../" class="logo"><img src="../assets/la-emblem.svg" alt="" width="36" height="36"> LEONARD APACANIS</a><nav><a href="../#about">About</a><a href="../#cybersecurity">Cybersecurity</a><a href="../#projects">Projects</a><a href="../#contact">Contact</a></nav></header>
+<main class="section investigation-page"><p class="eyebrow">CYBERSECURITY INVESTIGATION / PORTFOLIO WRITE-UP</p><h1>Network Traffic Analysis</h1><p class="investigation-intro">Inspect network configuration, routing, socket activity, DNS resolution, and packet-level evidence in a Linux environment.</p>
+<section><h2>Environment &amp; Tools</h2><p>Linux; ip, ss, ping, getent, curl, Wireshark, and dumpcap.</p></section>
+<section><h2>Methodology</h2><ol><li>Inspect interface addressing and routes with ip addr and ip route.</li>
+<li>Test gateway reachability with ping and inspect sockets with ss.</li>
+<li>Generate an HTTPS request with curl and check DNS resolution with getent.</li>
+<li>Capture a bounded packet sample with dumpcap and isolate ICMP in Wireshark using the icmp display filter.</li></ol></section>
+<section><h2>Evidence &amp; Findings</h2><ul><li>eth0 was UP with IPv4 address 100.115.92.195/28; the default gateway was 100.115.92.193.</li>
+<li>Four ICMP echo requests to the gateway received replies.</li>
+<li>The HTTPS connection completed before the next point-in-time socket snapshot, illustrating how short-lived connections can be missed.</li>
+<li>dumpcap collected 10 packets with zero drops; Wireshark showed ICMP Echo Request and Echo Reply packets.</li></ul></section>
+<section><h2>Defensive Takeaway</h2><p>Treat socket listings as snapshots, correlate DNS, process activity, destinations, and timestamps, and use bounded captures to investigate specific traffic.</p></section>
+<section><h2>Scope &amp; Limitations</h2><p>Results describe the test environment and capture period only; they do not prove the network was free of other activity or security issues.</p><p><a href="https://github.com/leonapacanis725-web/network-traffic-analysis" target="_blank" rel="noopener noreferrer">View source project and supporting evidence →</a></p></section>
+<section class="project-card"><h2>Want feedback on your cybersecurity README?</h2><p>The $19 Beginner Cybersecurity Portfolio &amp; README Review provides written recommendations on clarity, evidence, and organization for one beginner GitHub repository. It is a documentation review—not penetration testing, live scanning, or certification.</p><p><a class="primary-button" href="https://buy.stripe.com/3cI5kC2VFf6Hbrm7sU4Vy00">Request the $19 Review →</a></p></section><p><a href="../#cybersecurity">← Back to cybersecurity portfolio</a></p></main>
+<footer><p>© 2026 Leonard Apacanis. Built with curiosity and code.</p></footer>
+</body>
+</html>
