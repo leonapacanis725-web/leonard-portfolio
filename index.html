@@ -22,7 +22,8 @@
           "@id": "https://leonapacanis725-web.github.io/leonard-portfolio/#person",
           "name": "Leonard Apacanis",
           "url": "https://leonapacanis725-web.github.io/leonard-portfolio/",
-          "jobTitle": "Aspiring SOC Analyst",
+          "jobTitle": "Aspiring SOC Analyst & Defensive Cybersecurity Practitioner",
+          "knowsAbout": ["Security Operations Center (SOC)", "Linux command-line security", "Windows Event Log analysis", "Network traffic analysis", "Wireshark and packet capture", "HTTP and TLS analysis", "Phishing investigation", "CVE vulnerability triage", "Python scripting", "Git and GitHub"],
           "sameAs": [
             "https://github.com/leonapacanis725-web",
             "https://betterhacker.org/"
@@ -31,13 +32,14 @@
         {
           "@type": "Service",
           "@id": "https://leonapacanis725-web.github.io/leonard-portfolio/#portfolio-review",
-          "name": "Beginner Cybersecurity Portfolio &amp; README Review",
+          "name": "Beginner Cybersecurity Portfolio & README Review",
           "description": "A scoped review of one beginner cybersecurity GitHub repository, providing written recommendations for README clarity, evidence, and organization. Not penetration testing, live scanning, or security certification.",
           "provider": { "@id": "https://leonapacanis725-web.github.io/leonard-portfolio/#person" },
           "offers": {
             "@type": "Offer",
             "price": "19.00",
             "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
             "url": "https://buy.stripe.com/3cI5kC2VFf6Hbrm7sU4Vy00"
           }
         }
@@ -79,6 +81,14 @@
         hands-on: investigate real-world concepts, build useful tools,
         document findings, and turn knowledge into working projects.
     </p>
+    <div class="skills-panel" aria-labelledby="skills-heading">
+<h3 id="skills-heading">Skills &amp; Tools</h3>
+<p><strong>Linux CLI:</strong> <code>journalctl</code>, <code>grep</code>, <code>stat</code>, <code>chmod</code>, <code>ps</code>, <code>ss</code></p>
+<p><strong>Windows:</strong> Security Event Logs, Event IDs, authentication and account-change correlation</p>
+<p><strong>Network:</strong> Wireshark, <code>dumpcap</code>, packet capture, ICMP, DNS and socket inspection</p>
+<p><strong>Web:</strong> <code>curl</code>, HTTP response analysis, TLS certificate and security-header review</p>
+<p><strong>Development:</strong> Python, Git, GitHub, Bash and JSON</p>
+</div>
 </section>
 
 <section id="cybersecurity" class="section">
@@ -135,6 +145,17 @@
         </article>
 
     </div>
+    <div class="writeup-panel"><h3>Investigation Write-ups</h3>
+<p>Read the methods, evidence, findings, defensive takeaways, and scope limitations in seven focused static reports.</p>
+<ul class="writeup-list">
+<li><a href="investigations/linux-security-basics.html">Linux Security Basics</a></li>
+<li><a href="investigations/windows-event-log-investigation.html">Windows Event Log Investigation</a></li>
+<li><a href="investigations/network-traffic-analysis.html">Network Traffic Analysis</a></li>
+<li><a href="investigations/web-security-analysis.html">Web Security Analysis</a></li>
+<li><a href="investigations/linux-log-hunting.html">Linux Log Hunting</a></li>
+<li><a href="investigations/phishing-email-investigation.html">Phishing Email Investigation</a></li>
+<li><a href="investigations/log4shell-vulnerability-triage.html">Log4Shell Vulnerability Triage</a></li>
+</ul></div>
 </section>
 
 <section id="projects" class="section">
@@ -158,10 +179,7 @@
         <article class="project-card">
             <h3>LIIFES</h3>
             <p>
-                An early-stage systems-thinking and decision-support
-                concept that tracks Reality Deltas, maps cascading impacts
-                across connected constraints, and supports reorientation
-                through evidence-based, human-authorized decisions.
+                An early-stage systems-thinking and decision-reliability concept. LIIFES explores Reality Delta tracking and cascading impacts to support evidence-informed incident triage and risk prioritization, with reorientation remaining human-authorized. It is a private concept in development, not an operational security product.
             </p>
             <a href="https://github.com/leonapacanis725-web/LIIFES" target="_blank" rel="noopener noreferrer">View GitHub Repository (Private) →</a>
             <span>Concept Development</span>
@@ -184,12 +202,29 @@
                 completion, deletion, input validation, and persistent JSON
                 storage. Manually verified 11 behaviors covering core workflows,
                 invalid input, empty-list handling, and saving and reloading data.
-                These are manual checks, not automated unit tests.
+                The next engineering milestone is to convert the manually verified behaviors into repeatable automated tests, beginning with focused <code>pytest</code> coverage. Automated test coverage has not yet been claimed.
             </p>
             <a href="https://github.com/leonapacanis725-web/leonard-portfolio/tree/main/projects/software-engineering-task-tracker" target="_blank" rel="noopener noreferrer">View Project →</a>
         </article>
 
     </div>
+<div class="sample-audit project-card" id="sample-audit">
+<h3>Preview the $19 Portfolio &amp; README Review</h3>
+<p>This illustrative sample shows the kind of written feedback a beginner can expect. It is an example, not a client result or a claim that a real customer's repository was reviewed.</p>
+<details><summary>View an example README improvement</summary>
+<div class="sample-before-after"><div><h4>Before — unclear project summary</h4><pre><code># My Linux Project
+I used Linux commands and learned security.</code></pre></div>
+<div><h4>After — clearer scope and evidence</h4><pre><code># Linux Security Basics
+## Objective
+Review file permissions and account privileges.
+## Evidence
+Used stat, chmod, id, and groups.
+## Finding
+A test file changed from 0644 to 0600, then was restored.
+## Limitation
+Educational exercise in a personal lab.</code></pre></div></div>
+<h4>Example five-point review checklist</h4><ol><li>Is the project objective clear?</li><li>Are the environment and tools identified?</li><li>Can a reader follow the commands or evidence?</li><li>Are findings separated from assumptions?</li><li>Are limitations and scope stated honestly?</li></ol></details>
+<p><a href="#contact" class="primary-button">Request the $19 Review →</a></p></div>
 </section>
 
 <section id="contact" class="section">
