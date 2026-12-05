@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Linux security permissions",
+    "text": "A Linux security investigation: I checked file permissions with stat and chmod, reviewed account groups, and validated process ownership. The key lesson: verify permissions and process owners rather than relying on broad text matches.",
+    "url": "https://leonapacanis725-web.github.io/leonard-portfolio/investigations/linux-security-basics.html"
+  },
+  {
+    "title": "Windows event correlation",
+    "text": "My Windows Event Log investigation correlated failed logons, a successful administrator login, privileged activity, account creation, and an audit-log clear. The sequence was suspicious, but the report keeps observed evidence separate from conclusions.",
+    "url": "https://leonapacanis725-web.github.io/leonard-portfolio/investigations/windows-event-log-investigation.html"
+  },
+  {
+    "title": "Network traffic analysis",
+    "text": "In a Linux network investigation, I compared socket snapshots with packet capture. Short-lived connections can disappear before the next snapshot—one reason packet-level evidence and timestamps matter.",
+    "url": "https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/network-traffic-analysis.html"
+  },
+  {
+    "title": "Web security with curl",
+    "text": "I used curl to compare HTTP and HTTPS behavior, TLS certificate verification, protocol negotiation, redirects, and security headers. A successful HTTPS request is useful evidence, but it is not a complete website security assessment.",
+    "url": "https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/web-security-analysis.html"
+  },
+  {
+    "title": "Linux log hunting",
+    "text": "Linux log hunting is about context: review journal entries and login history, correlate what is available, and avoid treating an isolated service error as proof of compromise.",
+    "url": "https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/linux-log-hunting.html"
+  },
+  {
+    "title": "Phishing email investigation",
+    "text": "My simulated phishing investigation checked a lookalike sender domain, urgency tactics, a misleading link hostname, and an unexpected ZIP attachment. Safe handling starts with not opening suspicious links or files.",
+    "url": "https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/phishing-email-investigation.html"
+  },
+  {
+    "title": "Log4Shell vulnerability triage",
+    "text": "My Log4Shell triage reviewed CVE-2021-44228, affected Log4j components, CISA KEV status, exposure questions, and remediation priorities. It is research-based triage—not a claim that a live system was scanned.",
+    "url": "https://leonardapacanis725-web.github.io/leonard-portfolio/investigations/log4shell-vulnerability-triage.html"
+  }
+]
