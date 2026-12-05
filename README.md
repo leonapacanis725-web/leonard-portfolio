@@ -43,3 +43,26 @@ leonard-portfolio/
 ---
 
 This portfolio is a work in progress. Projects are documented to reflect the work completed and evidence available in their respective repositories.
+
+
+## Investigation Write-ups
+
+Seven focused static HTML reports are published from the `investigations/` directory:
+
+- [linux security basics](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/linux-security-basics.html)
+- [windows event log investigation](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/windows-event-log-investigation.html)
+- [network traffic analysis](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/network-traffic-analysis.html)
+- [web security analysis](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/web-security-analysis.html)
+- [linux log hunting](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/linux-log-hunting.html)
+- [phishing email investigation](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/phishing-email-investigation.html)
+- [log4shell vulnerability triage](https://leonapacanis725-web.github.io/leonard-portfolio/investigations/log4shell-vulnerability-triage.html)
+
+Each report explains its objective, environment, methodology, findings, defensive takeaway, and limitations, and links to the supporting project. The reports are educational documentation, not claims of production-system access or penetration testing.
+
+## Portfolio Review Service
+
+The **Beginner Cybersecurity Portfolio & README Review** is a scoped $19 documentation review of one beginner GitHub repository. It provides written recommendations on README clarity, evidence, and organization. It is not penetration testing, live scanning, or security certification. [View the offer and illustrative sample audit](https://leonapacanis725-web.github.io/leonard-portfolio/#sample-audit).
+
+## Automated Distribution
+
+The repository includes a weekly evergreen-post workflow in `.github/workflows/weekly-distribution.yml`, a reusable post queue in `social/posts.json`, and a Python publisher in `scripts/weekly_social_post.py`. To activate scheduled Mastodon publishing, add a repository Actions secret named `MASTODON_ACCESS_TOKEN` for the intended account. See `social/README.md` for setup and controls.
