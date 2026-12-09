@@ -1,0 +1,37 @@
+name: Scheduled Mastodon Post
+on:
+  schedule:
+    - cron: '0 15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Post next queued item to Mastodon
+        env:
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+          MASTODON_INSTANCE: ${{ secrets.MASTODON_INSTANCE }}
+        run: |
+          python3 -c '
+          import os, urllib.request, urllib.parse, json
+          qfile = "mastodon_queue.txt"
+          if not os.path.exists(qfile): exit(0)
+          lines = [l.strip() for l in open(qfile) if l.strip()]
+          if not lines: exit(0)
+          url = os.environ["MASTODON_INSTANCE"].rstrip("/") + "/api/v1/statuses"
+          data = urllib.parse.urlencode({"status": lines[0]}).encode()
+          req = urllib.request.Request(url, data=data, headers={"Authorization": "Bearer " + os.environ["MASTODON_TOKEN"]})
+          urllib.request.urlopen(req)
+          open(qfile, "w").write("\n".join(lines[1:]) + ("\n" if len(lines) > 1 else ""))
+          '
+      - name: Update queue file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add mastodon_queue.txt
+          git diff --staged --quiet || git commit -m "chore: pop published Mastodon post" && git push
