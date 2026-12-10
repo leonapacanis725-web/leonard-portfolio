@@ -1,0 +1,13 @@
+Cybersecurity starts with understanding the evidence. Reviewing Linux authentication logs can reveal failed login attempts, unusual activity, and clues worth investigating. #CyberSecurity #Linux #InfoSec
+
+A good security investigation needs more than a conclusion. It needs a clear timeline, supporting evidence, and practical next steps. That's the approach behind my defensive security portfolio. #SOC #CyberSecurity
+
+Network visibility matters. Tools like Wireshark help turn packet captures into useful observations about network conversations and potential problems. #Wireshark #NetworkSecurity #InfoSec
+
+Strong fundamentals make a difference. Practicing Linux commands such as grep, journalctl, stat, and chmod builds the skills needed to investigate and understand system activity. #Linux #CyberSecurity
+
+Security findings should be clear and reproducible. I focus on documenting what was observed, why it matters, and what defensive action should be considered. #BlueTeam #SOCAnalyst #CyberSecurity
+
+Understanding HTTPS means looking beyond the padlock. Learning how curl and TLS help inspect secure connections is part of building practical network troubleshooting skills. #TLS #Networking #CyberSecurity
+
+I'm building my cybersecurity portfolio through hands-on practice, investigation write-ups, and clear technical documentation. Explore the projects and follow the progress: https://leonapacanis725-web.github.io/leonard-portfolio/ #CyberSecurity #InfoSec
