@@ -15,6 +15,6 @@ jobs:
           python-version: '3.x'
       - name: Publish this week's evergreen post
         env:
-          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_ACCESS_TOKEN }}
+          MASTODON_ACCESS_TOKEN: ${{ secrets.MASTODON_TOKEN }}
           MASTODON_API_BASE: https://mastodon.social
         run: python scripts/weekly_social_post.py
