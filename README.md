@@ -20,7 +20,7 @@ This portfolio documents a practical, project-based approach to learning and bui
 
 ## Independent Projects
 
-- **[Better Hacker](https://betterhacker.org/)** — A beginner cybersecurity learning platform with lessons, hands-on labs, investigations, and portfolio exercises. [Source code](https://github.com/leonapacanis725-web/Better-Hacker).
+- **[Better Hacker](https://betterhacker.org/)** — A beginner cybersecurity learning platform with lessons, hands-on labs, investigations, and portfolio exercises. Recent engineering work includes Node.js automated testing, Python source-integrity validation, JavaScript syntax checks, and public job-feed validation. [Source code](https://github.com/leonapacanis725-web/Better-Hacker) · [Source-integrity PR #80](https://github.com/leonapacanis725-web/Better-Hacker/pull/80) · [Successful job-feed workflow](https://github.com/leonapacanis725-web/Better-Hacker/actions/runs/49692858798).
 - **LIIFES** — An independent systems-thinking and decision-support concept focused on requirements, capabilities, risks, outcomes, and human authorization.
 - **[Cybersecurity Bootcamp](https://github.com/leonapacanis725-web/cybersecurity-bootcamp)** — A 14-day hands-on learning journey covering cybersecurity investigations, scripting, technical analysis, and portfolio development.
 
