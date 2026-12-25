@@ -1,1 +1,0 @@
-My cybersecurity portfolio brings together practical defensive work: Linux log analysis, Windows event logs, network traffic inspection, and investigation write-ups. I'm focused on turning hands-on learning into clear, useful security evidence. Take a look: https://leonapacanis725-web.github.io/leonard-portfolio/ #CyberSecurity #BlueTeam #InfoSec
