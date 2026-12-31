@@ -19,7 +19,7 @@ jobs:
         run: |
           python3 -c '
           import os, urllib.request, urllib.parse
-          qfile = ".github/workflows/mastodon_queue.txt"
+          qfile = "data/mastodon_queue.txt"
           token = os.environ.get("MASTODON_TOKEN", "").strip()
           instance = os.environ.get("MASTODON_INSTANCE", "").strip()
           if not token or not instance:
@@ -28,7 +28,7 @@ jobs:
               raise SystemExit("Queue file is missing: " + qfile)
           lines = [l.strip() for l in open(qfile, encoding="utf-8") if l.strip()]
           if not lines:
-              raise SystemExit("Queue file is empty; no Mastodon post was published.")
+              print("Queue file is empty; skipping Mastodon post."); raise SystemExit(0)
           url = instance.rstrip("/") + "/api/v1/statuses"
           data = urllib.parse.urlencode({"status": lines[0]}).encode()
           req = urllib.request.Request(url, data=data, headers={"Authorization": "Bearer " + token})
@@ -42,6 +42,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add .github/workflows/mastodon_queue.txt
+          git add data/mastodon_queue.txt
           git diff --staged --quiet || git commit -m "chore: pop published Mastodon post"
           git push
